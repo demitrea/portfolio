@@ -12,14 +12,11 @@ verified content from the author.
    - the institutions and years for the J.D., MBA and MHA
    - bar admissions, licensure, publications, honors or affiliations
    The section currently shows only what the document states.
-2. **Entry 1 (Health Equity and Civil Rights Law Brief): screenshot title mismatch.**
-   Document version 2 adds one screenshot under "See It." It is titled **"Daily AI and Law
-   Practice Briefing"** (dated Monday, November 30, 2026), not "Health Equity & Civil Rights
-   Law Brief," and its five categories (courts and rules, professional responsibility, etc.)
-   differ from the scope described in section 3. It is shown as placed in the document.
-   Confirm it is the intended image. The capture is also cut off mid-sentence at the bottom
-   ("...I didn't find the court's own order or"). The "verification table" mentioned in
-   section 7 is not included in the document.
+2. **Entry 1 (Health Equity and Civil Rights Law Brief).** The "Daily AI and Law Practice
+   Briefing" screenshot (added in document version 2) was confirmed by the author as the
+   intended image for this entry. Remaining items: the capture is cut off mid-sentence at the
+   bottom ("...I didn't find the court's own order or"), and the "verification table"
+   mentioned in section 7 is not included in the document.
 3. **Entry 4 (Sickle Cell Policy Intelligence): excluded.** The document marks it "IN
    DEVELOPMENT," with testing results, revisions and the published application all
    "pending," and it ends with an authoring note saying it is "not a completed first-person
