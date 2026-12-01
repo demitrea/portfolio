@@ -43,9 +43,9 @@
 | C3 | Full LinkedIn URL restored as link text (D3), then made to wrap after slashes on phones | `1a15b95`, 7:15 PM; `5699c71`, 7:17 PM |
 | C4 | Notes file brought up to date (D4) | `1a15b95`, 7:15 PM |
 | C5 | Markers confirmed as artifacts and kept off the site; all published entries use identical headings (D5) | `83a6980`, 7:24 PM |
-| C6 | All report and notes dates restated in Eastern Time (D6) | this release |
-| C7 | **Entry 2, Section 7:** author-written sentence added (D7): "Expanding access to legal resources should not come at the expense of accuracy, reliability or individualized legal assessment." | this release |
-| C8 | **Entry 3, Sections 2, 3 and 7:** four author-approved passages (146 words) added (D8), positioning LuxeLifeOS as a personal Chief of Staff that democratizes access to executive-level strategic management | this release |
+| C6 | All report and notes dates restated in Eastern Time (D6) | `6b3a9cf` |
+| C7 | **Entry 2, Section 7:** author-written sentence added (D7): "Expanding access to legal resources should not come at the expense of accuracy, reliability or individualized legal assessment." | `6b3a9cf` |
+| C8 | **Entry 3, Sections 2, 3 and 7:** four author-approved passages (146 words) added (D8), positioning LuxeLifeOS as a personal Chief of Staff that democratizes access to executive-level strategic management | `6b3a9cf` |
 
 **Feature check for C8.** Every feature named in the new Section 3 sentence is implemented in the published LuxeLifeOS code:
 - 30/60/90-day, 6-month and 12-month goal horizons
@@ -71,7 +71,7 @@ The wording follows the app's labels ("12-month", "protected time"). The app mak
 | 4 | `e1b2196`, 7:08 PM | Blurry screenshots replaced with full-resolution captures. The claude.ai viewer bar was trimmed off, and sharper versions are served to high-resolution screens. |
 | 5 | `1a15b95` / `5699c71`, 7:15–7:17 PM | Audit corrections C1–C4, with the LinkedIn address wrapping after its slashes on phones. |
 | 6 | `83a6980`, 7:24 PM | **Editorial headshot:**<br>• home page: two columns, with the portrait in an offset gold frame and the portrait on top on phones<br>• About Me: tighter crop<br>• Entry 3: dashboard as primary image, plus captioned supplementary home-screen evidence |
-| 7 | this release | Content synchronized with document version 3 (C7, C8). No design changes. |
+| 7 | `6b3a9cf` | Content synchronized with document version 3 (C7, C8). No design changes. |
 
 ## 5. Final verification results
 
@@ -94,7 +94,12 @@ The wording follows the app's labels ("12-month", "protected time"). The app mak
 | 2. JusticeAccess AI | 445 | 18 | **463** | ✅ |
 | 3. LuxeLifeOS | 391 | 146 | **537** | ✅ |
 
-**Deployment:** see "Deployment confirmation" below.
+**Deployment confirmation (November 30, 2026, 7:49 PM EST):**
+- Content commit `6b3a9cf` deployed by GitHub Pages (build and deploy succeeded).
+- Live page fetched with no credentials and byte-identical to the commit. All five new passages present.
+- All 7 images return 200. The LuxeLifeOS app and both Claude artifacts return 200. LinkedIn returned 999 (bot block; manual review).
+- Layout at 320 px, iPhone 13, iPad Mini, 1024, 1440 and 1920 px: no horizontal overflow, 7/7 images loaded, menu navigation lands each section below the fixed header, no script errors.
+- This report was then committed in a separate report-only commit (no page changes). The live page was re-checked afterward.
 
 ## 6. Remaining limitations and items for manual review
 
