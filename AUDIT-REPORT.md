@@ -73,9 +73,9 @@
 
 1. **Entry 3 word count.** 434 words (391 in sections 1–7), below the 450 minimum. Adding text would mean writing new content in the author's voice, which the content-integrity rule forbids. The author needs to add at least 16 words (full count) or 59 (sections 1–7 only).
 2. **Entry 2 word count.** 494 words in full, but 445 if only sections 1–7 count. Whether this passes depends on how the requirement is measured.
-3. **Headshot.** Needs to be re-uploaded as a file.
-4. **LinkedIn.** Open it by hand to confirm the profile loads.
-5. **Stray `[3]`/`[4]`/`[5]` markers** in the document's Entry 3 headings. They are omitted on the site and still need the author's decision.
+3. **LinkedIn.** Open it by hand to confirm the profile loads.
+
+(The headshot and the stray-marker decision, open at first audit, were resolved in Revision 3 below.)
 
 ## Design iterations
 
@@ -90,7 +90,9 @@
 | — | (GitHub settings) | **Repository made public and GitHub Pages turned on** by the author. First deployment succeeded. | This session can only create private repositories and can't change Pages settings. |
 | 4 | `e1b2196` | **Replaced the three blurry screenshots** with the author's full-resolution captures. Trimmed the claude.ai viewer bar from the JusticeAccess capture. Added full-width and phone-width image layouts, with sharper versions for high-resolution screens. | The original images were 265–471 px wide and looked blurry. |
 | 5 | `1a15b95` | **Audit corrections 1–4** above. Smaller-caps style for the home-page "Entry" labels. | Line-by-line comparison with the document. |
-| 6 | follow-up | **Line-break points in the LinkedIn address** after each slash. | The full address (Correction 3) broke mid-word at phone widths. |
+| 6 | `5699c71` | **Line-break points in the LinkedIn address** after each slash. | The full address (Correction 3) broke mid-word at phone widths. |
+| 7 | Revision 3 | **Editorial headshot layout.** On the home page, two columns: name and credentials on the left, the full portrait on the right in an offset gold frame. On phones the portrait sits on top. About Me gets a tighter head-and-shoulders crop under "Focus". The DK monogram stays in the header and footer. | Author supplied a headshot and asked for an editorial layout. |
+| 8 | Revision 3 | **Entry 3 image order and supplementary evidence.** The dashboard is now first and largest (360 px), then the morning briefing, then the cropped home-screen folder with an italic caption. | Author asked for the dashboard as the primary image and the home-screen screenshot as supplementary evidence. |
 
 ## Post-correction verification (live site, after deployment of `1a15b95`)
 
@@ -106,3 +108,32 @@
   removed, it matches exactly.
 - Layout re-check at 320, 390, 768 and 1440 px: no horizontal overflow, all images loaded, no
   overflowing contact entries, no script errors.
+
+## Revision 3: Author-requested changes (December 1, 2026)
+
+### R3-1: Stray markers in Entry 3 headings
+
+| | |
+|---|---|
+| **1. Original content** | "4. How I Tested It[3]", "5. What I Changed[4]", "7. What This Shows[5]" |
+| **2. Discrepancy identified** | Checked whether these are citations. The .docx package has no footnotes, endnotes or comments parts. The text has no footnote, endnote, comment or field references. `[3]`, `[4]` and `[5]` appear nowhere else in the document (no reference list). They are plain typed text, so they are formatting artifacts, not substantive citations. |
+| **3. Correction made** | None needed on the site: the markers had been left off the published headings since the first build. Confirmed and recorded as a resolved decision. |
+| **4. Final verification** | All three published entries use the same eight headings ("1. Summary" through "8. See It"), with no bracketed markers. Entry 4 is not published (in development). |
+
+### R3-2: Professional headshot added
+
+| | |
+|---|---|
+| **1. Original content** | Headshot supplied by the author (1600 × 2000 px). Not part of the .docx. |
+| **2. Discrepancy identified** | Earlier, the headshot arrived as an inline chat image that couldn't be used. It has now arrived as a file. |
+| **3. Correction made** | The home page shows the full portrait. About Me shows a tighter crop. Both come in standard and high-resolution versions (14–40 KB). The home-page image loads first, and the About image loads only when scrolled into view. The home-page alt text is "Professional headshot of Demitrea Kelley." The About copy has empty alt text so screen readers don't announce the same photo twice. |
+| **4. Final verification** | Both images load on desktop and mobile, with no horizontal overflow. |
+
+### R3-3: Entry 3 screenshots reordered; home-screen screenshot added
+
+| | |
+|---|---|
+| **1. Original content** | The document places the morning-briefing screenshot first and the dashboard second. The home-screen screenshot isn't in the document; the author supplied it separately. |
+| **2. Discrepancy identified** | Not an error. This was an author-requested change: make the dashboard the primary image, and add the home-screen screenshot if it clearly shows the app installed. |
+| **3. Correction made** | Dashboard first and largest, then the briefing. The home-screen screenshot was checked: it shows the LuxeLifeOS icon in an iPhone "Health & Fitness" folder alongside native apps, so it shows the app on the home screen. It was cropped to the folder and its title, which removes the personal wallpaper photo; only heavily blurred colour remains behind the frosted folder. It's shown smaller, below a divider, with the caption "Supplementary evidence: LuxeLifeOS installed on an iPhone home screen" (author-requested label, not document text). |
+| **4. Final verification** | All three images load in the new order. Entry 3's text is unchanged. |

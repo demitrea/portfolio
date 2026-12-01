@@ -24,11 +24,13 @@ verified content from the author.
 4. **Screenshots replaced (Nov 30, 2026).** The author supplied full-resolution
    replacements for the JusticeAccess AI intake screen and both LuxeLifeOS screens. The
    JusticeAccess capture was trimmed only to remove the claude.ai viewer bar above the
-   artifact. A fourth image (LuxeLifeOS installed in a "Health & Fitness" home-screen folder)
-   was supplied but is not yet used. Its wallpaper shows a blurred personal photo.
-5. **Professional headshot.** The author shared a headshot in chat on Nov 30, 2026, but it
-   arrived as an inline image, not a file, so it could not be added. It needs to be
-   re-uploaded as a file.
+   artifact. At the author's request (Dec 1, 2026), Entry 3 now shows the dashboard first,
+   then the briefing (the document's order was briefing first). A supplementary home-screen
+   screenshot, cropped to the "Health & Fitness" folder to remove the personal wallpaper
+   photo, follows with the caption "Supplementary evidence: LuxeLifeOS installed on an iPhone
+   home screen".
+5. **Professional headshot.** Supplied as a file on Dec 1, 2026. Used on the home page (full
+   portrait) and in About Me (head-and-shoulders crop).
 6. **Word count (450–650 words per entry).** Measured on the document text, which the site
    reproduces exactly:
    - Entry 1: 564 words including subheadings and links (516 in sections 1–7). Within range.
@@ -44,9 +46,9 @@ verified content from the author.
 ## Editorial handling
 
 - The LuxeLifeOS subheadings "How I Tested It", "What I Changed" and "What This Shows" end
-  with stray markers `[3]`, `[4]` and `[5]` in the document (literal text, not linked
-  footnotes or comments). They have been omitted from the headings. Confirm whether they
-  referred to sources that should be cited.
+  with `[3]`, `[4]` and `[5]` in the document. Verified as formatting artifacts: the .docx
+  has no footnotes, endnotes or comments, and no reference list. They are omitted from the
+  headings, as the author confirmed on Dec 1, 2026.
 - Structural UI labels were added for navigation only (no substantive content): "AI
   Portfolio", "Selected Work", "Education & Credentials", "Degrees", "Correspondence",
   "Skip to main content", "Menu", "Return to top", button labels such as "View the Claude

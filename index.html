@@ -51,16 +51,21 @@
   <!-- ============ HOME ============ -->
   <section class="hero" id="home" aria-labelledby="home-title">
     <div class="wrap hero-inner">
-      <svg class="mono mono-lg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-        <rect width="64" height="64" class="mono-bg"/>
-        <rect x="4.5" y="4.5" width="55" height="55" class="mono-line"/>
-        <rect x="7.5" y="7.5" width="49" height="49" class="mono-line thin"/>
-        <text x="32" y="41.5" text-anchor="middle" class="mono-text">DK</text>
-      </svg>
-      <p class="eyebrow">AI Portfolio</p>
-      <h1 id="home-title">Demitrea Kelley, <span class="post">J.D., MBA, MHA</span></h1>
-      <div class="rule rule-center" aria-hidden="true"><span></span></div>
-      <p class="hero-sub">LL.M. Candidate, Howard University School of Law</p>
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">AI Portfolio</p>
+          <h1 id="home-title">Demitrea Kelley, <span class="post">J.D., MBA, MHA</span></h1>
+          <div class="rule" aria-hidden="true"><span></span></div>
+          <p class="hero-sub">LL.M. Candidate, Howard University School of Law</p>
+        </div>
+        <figure class="portrait portrait-hero">
+          <picture>
+            <source type="image/webp" srcset="assets/img/headshot-480.webp 480w, assets/img/headshot-960.webp 960w" sizes="(max-width: 760px) 240px, 340px">
+            <img src="assets/img/headshot-480.jpg" width="480" height="600" fetchpriority="high" decoding="async"
+                 alt="Professional headshot of Demitrea Kelley.">
+          </picture>
+        </figure>
+      </div>
       <nav class="hero-index" aria-label="Portfolio entries">
         <a href="#entry-1"><span class="hi-num">Entry 1</span><span class="hi-title">Health Equity and Civil Rights Law Brief</span></a>
         <a href="#entry-2"><span class="hi-num">Entry 2</span><span class="hi-title">JusticeAccess AI</span></a>
@@ -76,6 +81,12 @@
         <p class="eyebrow">About Me</p>
         <h2 id="about-title">Focus</h2>
         <div class="rule" aria-hidden="true"><span></span></div>
+        <figure class="portrait portrait-profile">
+          <picture>
+            <source type="image/webp" srcset="assets/img/headshot-profile-400.webp 400w, assets/img/headshot-profile-800.webp 800w" sizes="(max-width: 860px) 180px, 220px">
+            <img src="assets/img/headshot-profile-400.jpg" width="400" height="500" loading="lazy" decoding="async" alt="">
+          </picture>
+        </figure>
       </header>
       <div class="prose">
         <p class="lead">My professional interests center on health law, civil rights litigation, and health equity, with a focus on advancing systemic accountability and protecting historically marginalized communities through litigation, policy reform, and legal advocacy. I aim to work with civil rights organizations, federal agencies, and legal institutions committed to advancing equitable access to justice and healthcare.</p>
@@ -324,6 +335,16 @@
             <p class="label-line">GitHub repository:</p>
             <p><a class="url" href="https://github.com/demitrea/LuxeLifeOS" target="_blank" rel="noopener">https://github.com/demitrea/LuxeLifeOS<span class="sr-only"> (opens in a new tab)</span></a></p>
             <div class="shot-pair">
+              <figure class="shot shot-phone shot-primary">
+                <a href="assets/img/luxelifeos-dashboard-921.webp" target="_blank" rel="noopener" class="shot-frame">
+                  <picture>
+                    <source type="image/webp" srcset="assets/img/luxelifeos-dashboard-680.webp 680w, assets/img/luxelifeos-dashboard-921.webp 921w" sizes="(max-width: 420px) calc(100vw - 4rem), 360px">
+                    <img src="assets/img/luxelifeos-dashboard-680.jpg" width="680" height="1477" loading="lazy" decoding="async"
+                         alt="LuxeLifeOS mobile dashboard showing prioritized tasks, Today's capacity marked Rest day, Follow-ups due, and an Executive Review for the week of Nov 23, with Today, My Life, My Goals and Boundaries tabs.">
+                  </picture>
+                  <span class="sr-only"> (open full-size image in a new tab)</span>
+                </a>
+              </figure>
               <figure class="shot shot-phone">
                 <a href="assets/img/luxelifeos-briefing-1320.webp" target="_blank" rel="noopener" class="shot-frame">
                   <picture>
@@ -334,17 +355,18 @@
                   <span class="sr-only"> (open full-size image in a new tab)</span>
                 </a>
               </figure>
-              <figure class="shot shot-phone">
-                <a href="assets/img/luxelifeos-dashboard-921.webp" target="_blank" rel="noopener" class="shot-frame">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/luxelifeos-dashboard-680.webp 680w, assets/img/luxelifeos-dashboard-921.webp 921w" sizes="(max-width: 420px) calc(100vw - 4rem), 340px">
-                    <img src="assets/img/luxelifeos-dashboard-680.jpg" width="680" height="1477" loading="lazy" decoding="async"
-                         alt="LuxeLifeOS mobile dashboard showing prioritized tasks, Today's capacity marked Rest day, Follow-ups due, and an Executive Review for the week of Nov 23, with Today, My Life, My Goals and Boundaries tabs.">
-                  </picture>
-                  <span class="sr-only"> (open full-size image in a new tab)</span>
-                </a>
-              </figure>
             </div>
+            <figure class="shot shot-supp">
+              <figcaption>Supplementary evidence: LuxeLifeOS installed on an iPhone home screen</figcaption>
+              <a href="assets/img/luxelifeos-homescreen-731.webp" target="_blank" rel="noopener" class="shot-frame">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/luxelifeos-homescreen-480.webp 480w, assets/img/luxelifeos-homescreen-731.webp 731w" sizes="(max-width: 340px) calc(100vw - 4rem), 260px">
+                  <img src="assets/img/luxelifeos-homescreen-480.jpg" width="480" height="650" loading="lazy" decoding="async"
+                       alt="iPhone home-screen folder titled Health &amp; Fitness containing the LuxeLifeOS app icon, a cream tile with a serif L, alongside Health, Sleep Cycle, Calm, Nike Training, Fitness, Nike Run Club and Brain.fm.">
+                </picture>
+                <span class="sr-only"> (open full-size image in a new tab)</span>
+              </a>
+            </figure>
           </section>
         </div>
       </div>
