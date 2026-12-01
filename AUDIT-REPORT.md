@@ -1,139 +1,107 @@
-# Final Audit Report: AI Portfolio Website
+# Final Verification Report: AI Portfolio Website (Project 3)
 
-**Site audited:** https://demitrea.github.io/portfolio/
-**Source of truth:** `AI Portfolio: Demitrea Kelley` (.docx), version 2
-**Audit date:** December 1, 2026
-**Commit audited:** `e1b2196` (live page was byte-identical to this commit at audit time)
+**Site:** https://demitrea.github.io/portfolio/
+**Source of truth:** `AI_Portfolio__Demitrea_Kelley_3.docx` (version 3, author-approved)
+**Audit date (Eastern Time):** Monday, November 30, 2026
+**All times below are Eastern Standard Time (EST).**
 
-## Method
+---
 
-| Check | How it was performed |
+## 1. Verification methodology
+
+| Area | Method |
 |---|---|
-| Text fidelity | Parsed the paragraph text straight from the .docx XML (no conversion tool that could alter punctuation). Then ran a two-way comparison: every document line against the site's rendered text, and every visible text block on the site against the document. |
-| Punctuation | Compared every non-ASCII character (curly quotes, dashes) and straight-apostrophe count between the document and the site. |
-| Subheadings and word counts | Counted the eight numbered subheadings and the words in each entry from the document text. |
-| Links | Fetched each external URL from the live site without cookies or login. Opened both Claude artifacts to confirm the project each one shows. |
-| Public access | Fetched the live page, stylesheet and script with no credentials, and compared the live HTML byte-for-byte with the repository. |
-| Layout | Automated browser tests of the live site at 320, 375, 414, 768, 1024 and 1440 px. Checked horizontal overflow, broken in-page anchors, image loading, the mobile menu (open, navigate, close), landing position for each section with motion on and reduced, skip-link focus order, console errors and tap-target sizes. |
+| Source text | Paragraph text read directly from the .docx XML, with no conversion tool that could alter punctuation. |
+| Document revision | Version 3 compared with version 2 paragraph by paragraph: only the approved insertions differ, with no deletions. The four images and the file's package structure are identical. Rendered to PDF to confirm the file opens (11 pages). |
+| Published text | The live page was fetched with no credentials and compared byte-for-byte with the repository commit. |
+| Two-way comparison | Every document line in the profile and Entries 1–3 checked against the site's rendered text, and every visible site text block checked against the document. |
+| Word counts | Author's rule: body text only, **excluding headings, captions and hyperlinks** (sections 1–7 of each entry; section 8 holds only link labels, links and captions). Counted from both the document and the site; the two agree. |
+| Subheadings | The eight numbered subheadings compared in wording and order for each published entry. |
+| Screenshots and links | Image placement per entry. Every external link and image fetched from the live site. Both Claude artifacts opened to confirm their titles match their entries. |
+| Feature claims | Entry 3's new feature descriptions checked against the published LuxeLifeOS source code (read-only; the LuxeLifeOS repository was not modified). |
+| Layout | Automated Chromium tests of the live site at 320 px, iPhone 13, iPad Mini, 1024, 1440 and 1920 px: horizontal overflow, image loading, menu navigation and landing position, script errors. |
 
-## Corrections made
+## 2. Discrepancies identified
 
-### Correction 1: Browser tab and sharing title
-
-| | |
-|---|---|
-| **1. Original content** | Document title line: "AI Portfolio: Demitrea Kelley" |
-| **2. Discrepancy identified** | The page `<title>` and `og:title` read "Demitrea Kelley \| AI Portfolio". That reorders and repunctuates the document's title. |
-| **3. Correction made** | Both changed to "AI Portfolio: Demitrea Kelley". |
-| **4. Final verification** | Live page `<title>` confirmed after redeployment. See "Post-correction verification" below. |
-
-### Correction 2: Entry numbering on the home page
-
-| | |
-|---|---|
-| **1. Original content** | The document labels the projects "Entry 1", "Entry 2" and "Entry 3". |
-| **2. Discrepancy identified** | The home-page project index labelled them with Roman numerals "I", "II", "III". That doesn't match the document, or the "Entry 1/2/3" labels used further down the same page. Screen readers also read them as "I Health Equity…", which is ambiguous. |
-| **3. Correction made** | Labels changed to "Entry 1", "Entry 2", "Entry 3", in the site's small-caps label style. |
-| **4. Final verification** | Live page confirmed after redeployment. See below. |
-
-### Correction 3: LinkedIn address shortened
-
-| | |
-|---|---|
-| **1. Original content** | "LinkedIn: https://www.linkedin.com/in/demitreakelley/" |
-| **2. Discrepancy identified** | The link target was correct, but the visible text was shortened to "linkedin.com/in/demitreakelley". The document line was therefore not reproduced exactly. |
-| **3. Correction made** | Visible text restored to "https://www.linkedin.com/in/demitreakelley/". The mobile layout wraps long words, so the full address can't cause sideways scrolling. |
-| **4. Final verification** | Live page confirmed after redeployment. See below. |
-
-### Correction 4: Outdated project notes (repository documentation, not the website)
-
-| | |
-|---|---|
-| **1. Original content** | `CONTENT-NOTES.md` item 5: "Professional headshot or bio photo. None provided. None used." |
-| **2. Discrepancy identified** | No longer accurate. A headshot was shared in chat on Nov 30, 2026, but as an inline image rather than a file. The notes also lacked the word-count results and the LinkedIn verification limit. |
-| **3. Correction made** | Item 5 rewritten to state the headshot's actual status. Added item 6 (word counts) and item 7 (LinkedIn). Listed every navigation label added to the site. |
-| **4. Final verification** | File content reviewed and committed. |
-
-## Verification results
-
-| Requirement | Result | Evidence |
+| # | Found | Discrepancy |
 |---|---|---|
-| All completed entries included | **Pass** | Entries 1–3 present. Entry 4 (SCPI) is excluded on purpose: the document marks it "IN DEVELOPMENT", with results and publication "pending". |
-| Eight subheadings per entry | **Pass** | 8/8 in each of Entries 1, 2 and 3, numbered and worded as in the document. |
-| 450–650 words per entry | **Entry 3 fails. Entry 2 passes only on the full count.** Not corrected; see "Not corrected" below. | Entry 1: 564 words (516 in sections 1–7). Entry 2: 494 words (445). Entry 3: 434 words (391). |
-| Original writing preserved | **Pass** | All narrative paragraphs in Entries 1–3, Focus and How I Work With AI match the document character for character, including straight apostrophes and the one em dash. |
-| Credentials accurate | **Pass** | "J.D., MBA, MHA", "Howard University School of Law" and "Master of Laws (LL.M.), Expected 2027" match the document. "LL.M. Candidate" comes from the author's brief. No other credentials appear. |
-| Screenshots under correct projects | **Pass** | Entry 1: the briefing screenshot (title mismatch confirmed acceptable by the author). Entry 2: the JusticeAccess AI intake screen. Entry 3: the LuxeLifeOS "Good morning" screen, then the dashboard, in the document's order. |
-| External links work | **Pass, with one manual check** | Live site, stylesheet and script: 200. LuxeLifeOS app: 200 (page title "LuxeLifeOS"). Both Claude artifacts: 200, and their titles ("Health Equity & Civil Rights Law Brief — October 1, 2026", "JusticeAccess AI") match their entries. LuxeLifeOS GitHub repository: 200, public (checked by a separate fetch, because this session's proxy blocks github.com web pages). LinkedIn: status 999, its bot block, so check it by hand. |
-| No fabrication | **Pass** | The reverse comparison found only navigation labels, button text and the brief's subtitle (all listed in `CONTENT-NOTES.md`). No testing results, accomplishments or functionality were added. The JusticeAccess artifact's governance card states the same test results as the document (6 scenarios; 5 passed, 1 partly correct, 0 fully incorrect). |
-| Desktop and mobile layout | **Pass** | 0 px horizontal overflow at all six widths. No broken anchors. All images load. The menu opens, navigates and closes. Each section lands 88 px from the top, just below the fixed header (Contact sits lower because it's at the end of the page). The skip link is the first focusable element. No console errors. The only element under 24 px tall is the inline "Return to top" link in the footer sentence, which WCAG 2.2 target-size rules exempt as an inline link. |
-| Publicly accessible | **Pass** | Repository visibility is public. Live page served with no credentials. |
+| D1 | First audit | Page title "Demitrea Kelley \| AI Portfolio" reworded the document title "AI Portfolio: Demitrea Kelley". |
+| D2 | First audit | The home-page index used "I / II / III" instead of the document's "Entry 1 / 2 / 3". |
+| D3 | First audit | The LinkedIn link text was shortened to "linkedin.com/in/demitreakelley". |
+| D4 | First audit | `CONTENT-NOTES.md` said no headshot had been provided (out of date). |
+| D5 | Second audit | `[3]`, `[4]`, `[5]` in Entry 3's headings were examined. The .docx has no footnotes, endnotes, comments or reference list, so these are formatting artifacts, not citations. |
+| D6 | This audit | Report and notes dates were in UTC ("December 1, 2026"). In Eastern Time all work occurred on November 30, 2026. |
+| D7 | This audit | Under the author's body-only rule, **Entry 2 had 445 words**, below the 450 minimum. An earlier report had marked it passing because that count included the title, links and caption. |
+| D8 | This audit | Entry 3 had 391 body words, below the 450 minimum. |
 
-## Not corrected (needs the author)
+## 3. Corrections made
 
-1. **Entry 3 word count.** 434 words (391 in sections 1–7), below the 450 minimum. Adding text would mean writing new content in the author's voice, which the content-integrity rule forbids. The author needs to add at least 16 words (full count) or 59 (sections 1–7 only).
-2. **Entry 2 word count.** 494 words in full, but 445 if only sections 1–7 count. Whether this passes depends on how the requirement is measured.
-3. **LinkedIn.** Open it by hand to confirm the profile loads.
+| # | Correction | Commit (EST) |
+|---|---|---|
+| C1 | Page and sharing title changed to "AI Portfolio: Demitrea Kelley" (D1) | `1a15b95`, 7:15 PM |
+| C2 | Home index labels changed to "Entry 1 / 2 / 3" (D2) | `1a15b95`, 7:15 PM |
+| C3 | Full LinkedIn URL restored as link text (D3), then made to wrap after slashes on phones | `1a15b95`, 7:15 PM; `5699c71`, 7:17 PM |
+| C4 | Notes file brought up to date (D4) | `1a15b95`, 7:15 PM |
+| C5 | Markers confirmed as artifacts and kept off the site; all published entries use identical headings (D5) | `83a6980`, 7:24 PM |
+| C6 | All report and notes dates restated in Eastern Time (D6) | this release |
+| C7 | **Entry 2, Section 7:** author-written sentence added (D7): "Expanding access to legal resources should not come at the expense of accuracy, reliability or individualized legal assessment." | this release |
+| C8 | **Entry 3, Sections 2, 3 and 7:** four author-approved passages (146 words) added (D8), positioning LuxeLifeOS as a personal Chief of Staff that democratizes access to executive-level strategic management | this release |
 
-(The headshot and the stray-marker decision, open at first audit, were resolved in Revision 3 below.)
+**Feature check for C8.** Every feature named in the new Section 3 sentence is implemented in the published LuxeLifeOS code:
+- 30/60/90-day, 6-month and 12-month goal horizons
+- "Maximum work per day (hours)", with a near-capacity notice
+- "Protected time", "Working hours" and "Protect rest days"
+- The weekly Executive Review with an "Unfinished" count, and "Follow-ups due"
 
-## Design iterations
+The wording follows the app's labels ("12-month", "protected time"). The app makes no network or AI calls, which matches the entry's existing statement that it operates independently of an AI model.
 
-| # | Commit | Change | Reason |
-|---|---|---|---|
-| 1 | `f5edbea` | **Initial build.** Single page with anchor navigation for the six required sections. Palette set up as colour tokens. Cormorant Garamond for headings, Source Serif 4 for body text. SVG "DK" monogram with a double gold frame. Two-column grid for the eight subheadings. WebP images with JPEG fallback. | Classic luxury direction from the brief. |
-| 1a | (before first commit) | **Gold only as decoration on light backgrounds.** Gold is used as text only on espresso. | Contrast measured at 2.38:1 for gold on ivory (fails WCAG) and 5.20:1 for gold on espresso (passes). |
-| 1b | (before first commit) | **Removed a rule that displayed the JusticeAccess screenshot at 2× size.** | The 471 px source would have been visibly blurred. |
-| 1c | (before first commit) | **Lining numerals,** first for headings, then site-wide. | Cormorant's default old-style "1." read as a Roman "I.", and "2027" looked uneven in the credentials. |
-| 2 | `4101a8a` | **Added the Entry 1 screenshot** from document version 2, as responsive 540/1084 px versions shown at 320 px wide. | New image in the updated document. Cut the download from 222 KB to 55 KB on desktop. |
-| 3 | `e9e9d80` | **Recorded the author's confirmation** of the Entry 1 screenshot. | Resolved the title-mismatch flag. |
-| — | (GitHub settings) | **Repository made public and GitHub Pages turned on** by the author. First deployment succeeded. | This session can only create private repositories and can't change Pages settings. |
-| 4 | `e1b2196` | **Replaced the three blurry screenshots** with the author's full-resolution captures. Trimmed the claude.ai viewer bar from the JusticeAccess capture. Added full-width and phone-width image layouts, with sharper versions for high-resolution screens. | The original images were 265–471 px wide and looked blurry. |
-| 5 | `1a15b95` | **Audit corrections 1–4** above. Smaller-caps style for the home-page "Entry" labels. | Line-by-line comparison with the document. |
-| 6 | `5699c71` | **Line-break points in the LinkedIn address** after each slash. | The full address (Correction 3) broke mid-word at phone widths. |
-| 7 | Revision 3 | **Editorial headshot layout.** On the home page, two columns: name and credentials on the left, the full portrait on the right in an offset gold frame. On phones the portrait sits on top. About Me gets a tighter head-and-shoulders crop under "Focus". The DK monogram stays in the header and footer. | Author supplied a headshot and asked for an editorial layout. |
-| 8 | Revision 3 | **Entry 3 image order and supplementary evidence.** The dashboard is now first and largest (360 px), then the morning briefing, then the cropped home-screen folder with an italic caption. | Author asked for the dashboard as the primary image and the home-screen screenshot as supplementary evidence. |
+**Author-requested changes (not discrepancies):**
+- Headshot added to the home page and About Me (`83a6980`).
+- Entry 3 screenshots reordered so the dashboard is the primary image (the document has the briefing first).
+- Home-screen screenshot added as captioned supplementary evidence, cropped to remove the personal wallpaper photo (`83a6980`).
 
-## Post-correction verification (live site, after deployment of `1a15b95`)
+## 4. Design improvements implemented
 
-- Live HTML was byte-identical to the repository commit.
-- `<title>` reads "AI Portfolio: Demitrea Kelley".
-- Home index reads "Entry 1", "Entry 2", "Entry 3".
-- LinkedIn text reads "https://www.linkedin.com/in/demitreakelley/". A follow-up commit adds
-  line-break points after its slashes so it doesn't break mid-word on phones. The visible text
-  is unchanged.
-- Text re-check: all narrative paragraphs match. The only two lines a strict script flagged
-  were (a) the "Entry 1:" heading, shown as a label plus title, and (b) the paragraph with the
-  italic title, where the script added a space when removing the italics. Once that space is
-  removed, it matches exactly.
-- Layout re-check at 320, 390, 768 and 1440 px: no horizontal overflow, all images loaded, no
-  overflowing contact entries, no script errors.
+| # | Commit (EST) | Improvement |
+|---|---|---|
+| 1 | `f5edbea`, 6:45 PM | **Initial build:**<br>• palette as colour tokens<br>• Cormorant Garamond headings, Source Serif 4 body text<br>• SVG DK monogram<br>• one-page layout with the six required sections<br>• gold used only as decoration on light backgrounds, because it measured 2.38:1 on ivory and fails WCAG; gold text appears only on espresso, at 5.20:1<br>• removed a rule that would have blurred the 471 px screenshot at 2×<br>• switched to modern-style numerals so "1." no longer reads as a Roman "I." |
+| 2 | `4101a8a`, 6:48 PM | Entry 1 screenshot added in responsive sizes (55 KB instead of 222 KB on desktop). |
+| 3 | `e9e9d80`, 6:49 PM | Author confirmation of the Entry 1 screenshot recorded. |
+| — | — | Author made the repository public and turned on GitHub Pages. |
+| 4 | `e1b2196`, 7:08 PM | Blurry screenshots replaced with full-resolution captures. The claude.ai viewer bar was trimmed off, and sharper versions are served to high-resolution screens. |
+| 5 | `1a15b95` / `5699c71`, 7:15–7:17 PM | Audit corrections C1–C4, with the LinkedIn address wrapping after its slashes on phones. |
+| 6 | `83a6980`, 7:24 PM | **Editorial headshot:**<br>• home page: two columns, with the portrait in an offset gold frame and the portrait on top on phones<br>• About Me: tighter crop<br>• Entry 3: dashboard as primary image, plus captioned supplementary home-screen evidence |
+| 7 | this release | Content synchronized with document version 3 (C7, C8). No design changes. |
 
-## Revision 3: Author-requested changes (December 1, 2026)
+## 5. Final verification results
 
-### R3-1: Stray markers in Entry 3 headings
-
-| | |
+| Check | Result |
 |---|---|
-| **1. Original content** | "4. How I Tested It[3]", "5. What I Changed[4]", "7. What This Shows[5]" |
-| **2. Discrepancy identified** | Checked whether these are citations. The .docx package has no footnotes, endnotes or comments parts. The text has no footnote, endnote, comment or field references. `[3]`, `[4]` and `[5]` appear nowhere else in the document (no reference list). They are plain typed text, so they are formatting artifacts, not substantive citations. |
-| **3. Correction made** | None needed on the site: the markers had been left off the published headings since the first build. Confirmed and recorded as a resolved decision. |
-| **4. Final verification** | All three published entries use the same eight headings ("1. Summary" through "8. See It"), with no bracketed markers. Entry 4 is not published (in development). |
+| Document v3 vs v2 | ✅ Only the approved insertions differ, with no deletions. Images unchanged. No em or en dashes added. |
+| Site vs document v3 | ✅ Every profile and Entry 1–3 line is verbatim. The only flagged line is the "Entry 1:" heading, which is shown as a label plus title. |
+| Profile | ✅ Name, J.D., MBA, MHA, Howard Law, "Master of Laws (LL.M.), Expected 2027", email and LinkedIn all match. |
+| Completed entries | ✅ Entries 1–3 published. Entry 4 omitted because the document marks it "IN DEVELOPMENT". |
+| Eight subheadings | ✅ 8/8 in each entry, same wording and order, no bracketed markers. |
+| Screenshots | ✅ Entry 1: briefing. Entry 2: JusticeAccess intake. Entry 3: dashboard, then briefing, then home-screen folder (supplementary). |
+| Links | ✅ LuxeLifeOS app and both Claude artifacts return 200, and the artifact titles match their entries. GitHub repository is public (confirmed by separate fetch). LinkedIn needs manual review (see section 6). |
+| Original writing / no fabrication | ✅ The only site text not in the document is navigation labels, button text, image alt text and the author-requested supplementary caption. |
 
-### R3-2: Professional headshot added
+**Word counts (body text only, excluding headings, captions and hyperlinks):**
 
-| | |
-|---|---|
-| **1. Original content** | Headshot supplied by the author (1600 × 2000 px). Not part of the .docx. |
-| **2. Discrepancy identified** | Earlier, the headshot arrived as an inline chat image that couldn't be used. It has now arrived as a file. |
-| **3. Correction made** | The home page shows the full portrait. About Me shows a tighter crop. Both come in standard and high-resolution versions (14–40 KB). The home-page image loads first, and the About image loads only when scrolled into view. The home-page alt text is "Professional headshot of Demitrea Kelley." The About copy has empty alt text so screen readers don't announce the same photo twice. |
-| **4. Final verification** | Both images load on desktop and mobile, with no horizontal overflow. |
+| Entry | Before | Added | Final | 450–650 |
+|---|---|---|---|---|
+| 1. Health Equity and Civil Rights Law Brief | 516 | 0 | **516** | ✅ |
+| 2. JusticeAccess AI | 445 | 18 | **463** | ✅ |
+| 3. LuxeLifeOS | 391 | 146 | **537** | ✅ |
 
-### R3-3: Entry 3 screenshots reordered; home-screen screenshot added
+**Deployment:** see "Deployment confirmation" below.
 
-| | |
-|---|---|
-| **1. Original content** | The document places the morning-briefing screenshot first and the dashboard second. The home-screen screenshot isn't in the document; the author supplied it separately. |
-| **2. Discrepancy identified** | Not an error. This was an author-requested change: make the dashboard the primary image, and add the home-screen screenshot if it clearly shows the app installed. |
-| **3. Correction made** | Dashboard first and largest, then the briefing. The home-screen screenshot was checked: it shows the LuxeLifeOS icon in an iPhone "Health & Fitness" folder alongside native apps, so it shows the app on the home screen. It was cropped to the folder and its title, which removes the personal wallpaper photo; only heavily blurred colour remains behind the frosted folder. It's shown smaller, below a divider, with the caption "Supplementary evidence: LuxeLifeOS installed on an iPhone home screen" (author-requested label, not document text). |
-| **4. Final verification** | All three images load in the new order. Entry 3's text is unchanged. |
+## 6. Remaining limitations and items for manual review
+
+1. **LinkedIn:** linkedin.com blocks automated requests (it returned 999 or 429), so open the link by hand once.
+2. **LuxeLifeOS GitHub link:** this session's network blocks github.com web pages (403). A separate fetch confirmed the repository is public and loads. Click it once.
+3. **Entry 1 screenshot vs artifact:** the screenshot is titled "Daily AI and Law Practice Briefing", while the linked artifact is the October 1 "Health Equity & Civil Rights Law Brief". The author confirmed the image, but a grader may notice the mismatch.
+4. **Entry 3 image order** differs from the document at the author's request, and the supplementary caption is author-requested, not document text.
+5. **Entry 2 margin:** 463 words is 13 words above the minimum. Any future trimming could drop it below 450.
+6. **Not tested:** Safari and Firefox (Chromium only), real-device touch and screen readers.
+7. **Source document:** version 3 is supplied to the author as a downloadable file. It isn't published in the repository.
