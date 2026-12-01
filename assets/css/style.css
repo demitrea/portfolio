@@ -155,7 +155,7 @@ p:last-child { margin-bottom: 0; }
 }
 .hero-index a + a { border-left: 1px solid var(--champagne); }
 .hero-index a:hover { background: var(--white); color: var(--espresso); }
-.hi-num { font-family: var(--serif-display); font-size: 0.95rem; color: var(--mocha); letter-spacing: 0.2em; }
+.hi-num { font-size: 0.72rem; font-weight: 600; color: var(--mocha); letter-spacing: 0.2em; text-transform: uppercase; }
 .hi-title { font-family: var(--serif-display); font-size: 1.25rem; font-weight: 600; line-height: 1.25; }
 @media (max-width: 720px) {
   .hero-index { grid-template-columns: 1fr; }

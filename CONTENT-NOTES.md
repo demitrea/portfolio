@@ -26,7 +26,20 @@ verified content from the author.
    JusticeAccess capture was trimmed only to remove the claude.ai viewer bar above the
    artifact. A fourth image (LuxeLifeOS installed in a "Health & Fitness" home-screen folder)
    was supplied but is not yet used. Its wallpaper shows a blurred personal photo.
-5. **Professional headshot or bio photo.** None provided. None used.
+5. **Professional headshot.** The author shared a headshot in chat on Nov 30, 2026, but it
+   arrived as an inline image, not a file, so it could not be added. It needs to be
+   re-uploaded as a file.
+6. **Word count (450–650 words per entry).** Measured on the document text, which the site
+   reproduces exactly:
+   - Entry 1: 564 words including subheadings and links (516 in sections 1–7). Within range.
+   - Entry 2: 494 words including subheadings and links (445 in sections 1–7). Within range
+     on the full count; 5 words short if only sections 1–7 count.
+   - Entry 3: 434 words including subheadings and links (391 in sections 1–7). **Below 450
+     on either count.** Text was not expanded, to preserve the original writing. The author
+     must add at least 16 words (full count) or 59 words (sections 1–7 only).
+7. **LinkedIn link not machine-verifiable.** linkedin.com answers automated requests with
+   status 999 (bot block), so the profile URL could not be confirmed by script. The URL
+   matches the document exactly. Check it manually.
 
 ## Editorial handling
 
@@ -35,7 +48,12 @@ verified content from the author.
   footnotes or comments). They have been omitted from the headings. Confirm whether they
   referred to sources that should be cited.
 - Structural UI labels were added for navigation only (no substantive content): "AI
-  Portfolio", "Selected Work", "Education & Credentials", "Correspondence", button labels
-  such as "View the Claude Artifact", and descriptive image alt text for accessibility.
+  Portfolio", "Selected Work", "Education & Credentials", "Degrees", "Correspondence",
+  "Skip to main content", "Menu", "Return to top", button labels such as "View the Claude
+  Artifact", and descriptive image alt text for accessibility. The subtitle "LL.M.
+  Candidate, Howard University School of Law" comes from the author's brief.
+- The Entry 3 title "LuxeLifeOS | Personal Chief of Staff" is shown as the title
+  "LuxeLifeOS" with "Personal Chief of Staff" as its subtitle, matching how Entry 2 shows
+  "Legal Services & Pro Bono Network." The wording is unchanged.
 - The document's "Focus" section appears under **About Me**; "How I Work With AI" appears
   under **Responsible AI Philosophy**.
