@@ -89,8 +89,20 @@
 | 3 | `e9e9d80` | **Recorded the author's confirmation** of the Entry 1 screenshot. | Resolved the title-mismatch flag. |
 | — | (GitHub settings) | **Repository made public and GitHub Pages turned on** by the author. First deployment succeeded. | This session can only create private repositories and can't change Pages settings. |
 | 4 | `e1b2196` | **Replaced the three blurry screenshots** with the author's full-resolution captures. Trimmed the claude.ai viewer bar from the JusticeAccess capture. Added full-width and phone-width image layouts, with sharper versions for high-resolution screens. | The original images were 265–471 px wide and looked blurry. |
-| 5 | this audit | **Audit corrections 1–4** above. Smaller-caps style for the home-page "Entry" labels. | Line-by-line comparison with the document. |
+| 5 | `1a15b95` | **Audit corrections 1–4** above. Smaller-caps style for the home-page "Entry" labels. | Line-by-line comparison with the document. |
+| 6 | follow-up | **Line-break points in the LinkedIn address** after each slash. | The full address (Correction 3) broke mid-word at phone widths. |
 
-## Post-correction verification
+## Post-correction verification (live site, after deployment of `1a15b95`)
 
-Filled in after the corrections were deployed. See the final section of the chat report or the deployment run for this commit.
+- Live HTML was byte-identical to the repository commit.
+- `<title>` reads "AI Portfolio: Demitrea Kelley".
+- Home index reads "Entry 1", "Entry 2", "Entry 3".
+- LinkedIn text reads "https://www.linkedin.com/in/demitreakelley/". A follow-up commit adds
+  line-break points after its slashes so it doesn't break mid-word on phones. The visible text
+  is unchanged.
+- Text re-check: all narrative paragraphs match. The only two lines a strict script flagged
+  were (a) the "Entry 1:" heading, shown as a label plus title, and (b) the paragraph with the
+  italic title, where the script added a space when removing the italics. Once that space is
+  removed, it matches exactly.
+- Layout re-check at 320, 390, 768 and 1440 px: no horizontal overflow, all images loaded, no
+  overflowing contact entries, no script errors.
