@@ -235,7 +235,9 @@ p:last-child { margin-bottom: 0; }
 .shot-frame:focus-visible { outline: 2px solid var(--mocha); outline-offset: 4px; }
 /* Source images are small; display near native size so they stay sharp. */
 .shot-frame img { width: auto; max-width: 100%; }
-.shot-tall .shot-frame img { width: 320px; }
+.shot-tall .shot-frame img, .shot-phone .shot-frame img { width: 320px; }
+.shot-wide .shot-frame { display: block; max-width: 1100px; }
+.shot-wide .shot-frame img { width: 100%; }
 .shot-pair { display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; }
 .shot-pair .shot { margin-top: 2rem; }
 

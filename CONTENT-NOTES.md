@@ -21,9 +21,11 @@ verified content from the author.
    DEVELOPMENT," with testing results, revisions and the published application all
    "pending," and it ends with an authoring note saying it is "not a completed first-person
    submission." Per instructions, it is omitted until completed and verified.
-4. **Screenshot resolution.** The JusticeAccess AI and LuxeLifeOS images are small (471×144, 265×151 and
-   461×507 px). They are shown at native size to avoid blur. Higher-resolution captures
-   would improve presentation.
+4. **Screenshots replaced (Nov 30, 2026).** The author supplied full-resolution
+   replacements for the JusticeAccess AI intake screen and both LuxeLifeOS screens. The
+   JusticeAccess capture was trimmed only to remove the claude.ai viewer bar above the
+   artifact. A fourth image (LuxeLifeOS installed in a "Health & Fitness" home-screen folder)
+   was supplied but is not yet used. Its wallpaper shows a blurred personal photo.
 5. **Professional headshot or bio photo.** None provided. None used.
 
 ## Editorial handling
